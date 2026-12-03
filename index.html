@@ -41,11 +41,7 @@ body {
 }
 
 img { max-width: 100% display: block; }
-img.perfil{
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-}
+
 a { text-decoration: none; color: inherit; }
 
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
@@ -194,6 +190,24 @@ a { text-decoration: none; color: inherit; }
   margin-bottom: 14px;
   background-size: contain;
   
+}
+  .equip-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.equip-avatar .perfil {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .equip-card h4 { font-family: var(--serif); font-size: 1.3rem; color: var(--sea-deep); }
 .equip-role { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 6px 0 12px; }
